@@ -1,9 +1,7 @@
 # Build
 build/
-cmake-build/
-out/
-Release/
-*.exe
+*.so
+*.pyd
 *.o
 *.obj
 
